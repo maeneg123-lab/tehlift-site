@@ -34,5 +34,5 @@ async def read_root(request: Request):
 
 @app.get("/zayavki", response_class=HTMLResponse)
 async def read_root(request: Request):
-    result = [{'name':"Учебного центра", "href":"/ucheb_center"}, {'name':"Испытательного центра", "href":"/ispit_center"}, {'name':"Экспертной организации", "href":"/expert_center"}]
+    result = [{'name':"Учебного центра", "href":"/ucheb_center"}, {'name':"Испытательного центра", "href":"/tehlift/ispit_center"}, {'name':"Экспертной организации", "href":"/tehlift/expert_center"}]
     return templates.TemplateResponse(request=request, name="zayavki.html", context={"result":result})
