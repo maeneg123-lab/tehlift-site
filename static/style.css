@@ -401,7 +401,7 @@ input {
 
 .hero-section {
     /* 1. Указываем путь к картинке. Она должна лежать в static/images/ */
-    background-image: url('/static/images/lift_main.jpeg');
+    background-image: url('images/lift_main.jpeg');
 
     /* 2. Картинка растягивается на весь блок, сохраняя пропорции */
     background-size: cover;
