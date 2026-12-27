@@ -10,7 +10,7 @@
         <h1>документация</h1>
         <div class="services">
             {% for r in result %}
-            <a href="/{{ r.href }}" class="button"><button class="button1">{{ r.name }}</button></a>
+            <a href="{{ r.href }}" class="button"><button class="button1">{{ r.name }}</button></a>
             {% endfor %}
         </div>
         <a href="/tehlift/" class="button"><button class="button2">назад</button></a>
